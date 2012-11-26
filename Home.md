@@ -1,7 +1,7 @@
 ### List of checks
-[IDF Checks](IdfChecks)
+[[IDF Checks|IdfChecks]]
 
-[SDRF Checks](SdrfChecks)
+[[SDRF Checks|SdrfChecks]]
 
 ### Stand-alone usage:
 
