@@ -1,5 +1,7 @@
 ### List of checks
-TBA
+[IDF Checks](IdfChecks)
+
+[SDRF Checks](SdrfChecks)
 
 ### Stand-alone usage:
 
