@@ -29,7 +29,7 @@ T* = experiment type to apply to (A - all, HTS - high throughput sequencing, MA 
 |Ref |Modality|T*|Title|Explanation|
 |----|--------|---|-----|-----------|
 |TS01| **error** |A| Name of a term source must be specified | `Term Source Name` field in IDF must be non empty|
-|TS02| **error** |A| Name of a term source must be unique | `Term Source Name` filed in IDF must have unique value (no duplicates in term source list is allowed)|
+|TS02| **error** |A| Name of a term source must be unique | `Term Source Name` filed in IDF must have unique value (no duplicates are allowed in term source list)|
 |TS03| warning |A| URL/File of a term source should be specified | `Term Source File` field in IDF should be non empty|
 |TS04| warning |A| Version of a term source should be specified | `Term Source Version` field in IDF  should be non empty|
 
