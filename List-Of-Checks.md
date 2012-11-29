@@ -4,12 +4,12 @@ IDF = Investigation Design Format
 
 SDRF = Sample and Data Relationship Format
 
-T* = experiment type to apply to (A - all, HTS - high throughput sequencing, MA - microarray) 
+Type = experiment type to apply to (A - all, HTS - high throughput sequencing, MA - microarray) 
 
 ## General Checks
 
-|Ref |Modality|T*|Title|Explanation|
-|----|--------|---|-----|-----------|
+|Ref |Modality|Type|Title|Explanation|
+|----|--------|----|-----|-----------|
 |G01 | **error** |A| Title (of an experiment) must be specified |`Investigation Title` field in IDF must be non empty |
 |G02 | **error** |A| Description (of an experiment) must be specified | `Experiment Description` field in IDF must non empty |
 |G03 | warning | A| Date (of an experiment) should be specified |`Date of Experiment` field in IDF should be non empty | 
@@ -26,8 +26,8 @@ T* = experiment type to apply to (A - all, HTS - high throughput sequencing, MA 
 |EFO|[http://www.ebi.ac.uk/efo/](http://www.ebi.ac.uk/efo/)|  
 |NCBI Taxonomy| [http://www.ncbi.nlm.nih.gov/taxonomy](http://www.ncbi.nlm.nih.gov/taxonomy)|
 
-|Ref |Modality|T*|Title|Explanation|
-|----|--------|---|-----|-----------|
+|Ref |Modality|Type|Title|Explanation|
+|----|--------|----|-----|-----------|
 |TS01| **error** |A| Name of a term source must be specified | `Term Source Name` field in IDF must be non empty|
 |TS02| **error** |A| Name of a term source must be unique | `Term Source Name` filed in IDF must have unique value (no duplicates are allowed in term source list)|
 |TS03| warning |A| URL/File of a term source should be specified | `Term Source File` field in IDF should be non empty|
