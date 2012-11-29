@@ -1,15 +1,9 @@
-### List of checks
-[[IDF Checks|IdfChecks]]
+Welcome to MageTabCheck wiki!
 
-[[SDRF Checks|SdrfChecks]]
+* Download and Install 
+* List Of Checks
+* Release Notes
+  * 1.0
 
-### Stand-alone usage:
+## MageTabCheck Usage
 
-To validate both IDF and SDRF files, put them in the same directory and run the following command:
-
-`
- java -jar magetabcheck-1.0.jar /path/to/idf
-`
-  
-### Library usage:
-TBA
