@@ -118,9 +118,9 @@ Type = experiment type to apply to (All - all, HTS - high throughput sequencing,
 ## Normalization Type Checks
 |Ref |Modality|Type|Title|Explanation|
 |----|--------|----|-----|-----------|
-|NT01|warning|All| |List of normalization types should be non empty|
-|NT02|warning|All| |A `Normalization Type` value should be non empty |
-|NT03|warning|All| |A `Normalization Term Source REF` value should be non empty |
+|NT01|warning|All| An experiment should have at least one normalization type specified | An IDF file should have at least one normalization type declaration |
+|NT02|warning|All| A normalization type should be defined by a term |A `Normalization Type` field in IDF should be non empty |
+|NT03|warning|All| A normalization type term should have term source specified |A `Normalization Term Source REF` field in IDF should be non empty |
 
 
 
