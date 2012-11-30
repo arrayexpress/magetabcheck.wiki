@@ -46,7 +46,7 @@ Type = experiment type to apply to (All - all, HTS - high throughput sequencing,
 |PR08| **error** | HTS | 'Library construction' protocol is required | + A `Protocol Type` field in IDF must be the name of [[EFO Library Construction Protocols| http://bioportal.bioontology.org/ontologies/49470/?p=terms&conceptid=efo%3AEFO_0004184 ]] class or one of its children; <br/> + `Protocol Term Source REF` must be the name of "EFO" term source; </br> (or use a "standard" protocol [issue #1](https://github.com/arrayexpress/magetabcheck/issues/1)) |
 |PR09| **error** | HTS |'Sequencing' protocol is required | + A `Protocol Type` field in IDF must be the name of [[EFO Sequencing Protocols | http://bioportal.bioontology.org/ontologies/49470/?p=terms&conceptid=efo%3AEFO_0004170]] class or one of its children;<br/> + `Protocol Term Source REF` must be the name of "EFO" term source declared in IDF;<br/> + `Protocol Hardware` field in IDF must contain comma separated list of protocol hardware (see the list of hardware below);<br/>(or use a "standard" protocol see [issue #1](https://github.com/arrayexpress/magetabcheck/issues/1)) |  
 
-### List Of Known Hardware
+### List Of Known Protocol Hardware
 * Illumina Genome Analyzer,
 * Illumina Genome Analyzer II,
 * Illumina Genome Analyzer IIx,
@@ -79,7 +79,18 @@ Type = experiment type to apply to (All - all, HTS - high throughput sequencing,
 |PB06| warning |All| A publication status should have term source specified | A `Publication Status Term Source REF` field in IDF should be non empty |
 
 ## Contact Checks 
-TBA
+|Ref |Modality|Type|Title|Explanation|
+|----|--------|----|-----|-----------|
+|C01 |**error**|All| At least one contact must be specified | An IDF file must contain contact details for at least one person |
+|C02 |**error**|All| Person's last name must be specified | A `Person Last Name` field in IDF must be non empty |
+|C03 |**error**|All| At least one contact must have email specified |`Person Email` filed in IDF must be non empty for at least one contact |
+|C04 |**error**|All| At least one contact must have a role specified | `Person Roles` field in IDF must be non empty for at least one contact|
+|C05 |**error**|All| At least one contact must have 'submitter' role specified | `Person Roles` field in IDF must be equal to 'submitter' for at least one contact |
+|С06 |**error**|HTS| A contact with 'submitter' role must have affiliation specified | `Person Affiliation` field in IDF must be non empty for a contact with 'submitter' role |
+|С07 | **error**|All| At least one contact with 'submitter' role must have an email specified | `Person Email` field in IDF must be non empty for at least one contact with 'submitter' role |
+|С08 | warning |All| A contact should have name specified |A `Person First Name` field in IDF should be non empty |
+|С09 | warning |All| A contact should have an affiliation specified |A `Person Affiliation` field in IDF should be non empty |
+|С10 | warning |All| A contact role(s) should have a term source specified | A `Person Roles Term Source REF` field in IDF should be non empty |  
 
 ## Experimental Factor Checks
 TBA
