@@ -104,16 +104,16 @@ Type = experiment type to apply to (All - all, HTS - high throughput sequencing,
 |Ref |Modality|Type|Title|Explanation|
 |----|--------|----|-----|-----------|
 |ED01|warning|MA|Microarray experiment must have at least one experimental design specified |List of experiment designs should be non empty |
-|ED02|warning|MA| An experimental design should be define by a term | An `Experimental Design` field in IDF should be non empty |
+|ED02|warning|MA| An experimental design should be defined by a term | An `Experimental Design` field in IDF should be non empty |
 |ED03|warning|MA| An experimental design term should have a term source |An `Experimental Design Term Source REF` field in IDF should be non empty |
 |ED04|**error**|HTS|HTS experiments must not use any array designs |An IDF file must not contain any array design definitions |
 
 ## Quality Control Type Checks
 |Ref |Modality|Type|Title|Explanation|
 |----|--------|----|-----|-----------|
-|QC01|warning|All|  |List of quality control types should be non empty |
-|QC02|warning|All|  |A `Quality Control Type` value should be non empty |
-|QC03|warning|All|  |A `Quality Control Term Source REF` value should be non empty |
+|QC01|warning|All| An experiment should have at least one quality control type specified |An IDF file should have at least one quality control type declaration |
+|QC02|warning|All| A quality control type should be defined by a term |A `Quality Control Type` value should be non empty |
+|QC03|warning|All| A quality control type term should have term source specified |A `Quality Control Term Source REF` field in IDF should be non empty |
 
 ## Normalization Type Checks
 |Ref |Modality|Type|Title|Explanation|
