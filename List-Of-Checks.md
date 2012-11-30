@@ -103,9 +103,10 @@ Type = experiment type to apply to (All - all, HTS - high throughput sequencing,
 ## Experimental Design Checks
 |Ref |Modality|Type|Title|Explanation|
 |----|--------|----|-----|-----------|
-|ED01|warning|All|   |List of experiment designs should be non empty |
-|ED02|warning|All|   |An `Experiment Design` value should be non empty |
-|ED03|warning|All|   |An `Experiment Design Term Source REF` value should be non empty |
+|ED01|warning|MA|Microarray experiment must have at least one experimental design specified |List of experiment designs should be non empty |
+|ED02|warning|MA| An experimental design should be define by a term | An `Experimental Design` field in IDF should be non empty |
+|ED03|warning|MA| An experimental design term should have a term source |An `Experimental Design Term Source REF` field in IDF should be non empty |
+|ED04|**error**|HTS|HTS experiments must not use any array designs |An IDF file must not contain any array design definitions |
 
 ## Quality Control Type Checks
 |Ref |Modality|Type|Title|Explanation|
