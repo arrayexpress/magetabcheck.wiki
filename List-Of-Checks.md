@@ -93,16 +93,33 @@ Type = experiment type to apply to (All - all, HTS - high throughput sequencing,
 |С10 | warning |All| A contact role(s) should have a term source specified | A `Person Roles Term Source REF` field in IDF should be non empty |  
 
 ## Experimental Factor Checks
-TBA
+|Ref |Modality|Type|Title|Explanation|
+|----|--------|----|-----|-----------|
+|EF01| **error** |All| An experiment must have at least one experimental factor specified | An IDF file must have description for at least one experimental factor |
+|EF02|warning|All| An experimental factor should have a term specified | An `Experimental Factor Type` field in IDF should be non empty |
+|EF03|warning|All| An experimental factor term should have term source specified | An `Experimental Factor Term Source REF` field in IDF should be non empty |
+|EF04|warning|All| An experimental factor should have name specified (to refer it from SDRF file) |An `Experimental Factor Name` field in IDF must be non empty |
 
 ## Experimental Design Checks
-TBA
+|Ref |Modality|Type|Title|Explanation|
+|----|--------|----|-----|-----------|
+|ED01|warning|All|   |List of experiment designs should be non empty |
+|ED02|warning|All|   |An `Experiment Design` value should be non empty |
+|ED03|warning|All|   |An `Experiment Design Term Source REF` value should be non empty |
 
 ## Quality Control Type Checks
-TBA
+|Ref |Modality|Type|Title|Explanation|
+|----|--------|----|-----|-----------|
+|QC01|warning|All|  |List of quality control types should be non empty |
+|QC02|warning|All|  |A `Quality Control Type` value should be non empty |
+|QC03|warning|All|  |A `Quality Control Term Source REF` value should be non empty |
 
 ## Normalization Type Checks
-TBA
+|Ref |Modality|Type|Title|Explanation|
+|----|--------|----|-----|-----------|
+|NT01|warning|All| |List of normalization types should be non empty|
+|NT02|warning|All| |A `Normalization Type` value should be non empty |
+|NT03|warning|All| |A `Normalization Term Source REF` value should be non empty |
 
 
 
