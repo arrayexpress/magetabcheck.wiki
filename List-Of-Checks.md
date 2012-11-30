@@ -39,15 +39,44 @@ Type = experiment type to apply to (All - all, HTS - high throughput sequencing,
 |PR01| **error** | All | At least one protocol must be used in an experiment | An IDF file must contain at least one protocol declaration ([issue #1](https://github.com/arrayexpress/magetabcheck/issues/1))  |
 |PR02| **error** | All | Name of a protocol must be specified (to refer it from SDRF file) | A `Protocol Name` field in IDF must be non empty |
 |PR03| **error** | All | Term/Accession of a protocol must be specified | A `Protocol Type` field in IDF must be non empty |
-|PR04| warning | All | Description of a protocol should be specified | A `Protocol Description` value should be non empty |
-|PR19| warning | All | Description of a protocol should be over 50 characters long | If a `Protocol Description` field in IDF is not empty then its value should be over 50 characters long |
-|PR08| warning | All | A protocol should have parameters | A `Protocol Parameters` field in IDF should be non empty |
-|PR17| warning | All | Term source of a protocol should be specified | A `Protocol Term Source REF` field in IDF should be non empty |
-|PR20| **error** | HTS | 'Library construction' protocol is required | A `Protocol Type` field in IDF must be the name of [[EFO Library Construction Protocols| http://bioportal.bioontology.org/ontologies/49470/?p=terms&conceptid=efo%3AEFO_0004184 ]] class or one of its children (or see [issue #1](https://github.com/arrayexpress/magetabcheck/issues/1)) |
-|PR21| **error** | HTS |'Sequencing' protocol is required | A `Protocol Type` field in IDF must be the name of [[EFO Sequencing Protocols | http://bioportal.bioontology.org/ontologies/49470/?p=terms&conceptid=efo%3AEFO_0004170]] class or one of its children (or see [issue #1](https://github.com/arrayexpress/magetabcheck/issues/1)) |  
+|PR04| warning | All | Term/Accession of a protocol should have term source specified | A `Protocol Term Source REF` field in IDF should be non empty |
+|PR05| warning | All | Description of a protocol should be specified | A `Protocol Description` value should be non empty |
+|PR06| warning | All | Description of a protocol should be over 50 characters long | If a `Protocol Description` field in IDF is not empty then its value should be over 50 characters long |
+|PR07| warning | All | A protocol should have parameters | A `Protocol Parameters` field in IDF should be non empty |
+|PR08| **error** | HTS | 'Library construction' protocol is required | + A `Protocol Type` field in IDF must be the name of [[EFO Library Construction Protocols| http://bioportal.bioontology.org/ontologies/49470/?p=terms&conceptid=efo%3AEFO_0004184 ]] class or one of its children; <br/> + `Protocol Term Source REF` must be the name of "EFO" term source; </br> (or use a "standard" protocol [issue #1](https://github.com/arrayexpress/magetabcheck/issues/1)) |
+|PR09| **error** | HTS |'Sequencing' protocol is required | + A `Protocol Type` field in IDF must be the name of [[EFO Sequencing Protocols | http://bioportal.bioontology.org/ontologies/49470/?p=terms&conceptid=efo%3AEFO_0004170]] class or one of its children;<br/> + `Protocol Term Source REF` must be the name of "EFO" term source declared in IDF;<br/> + `Protocol Hardware` field in IDF must contain comma separated list of protocol hardware (see the list of hardware below);<br/>(or use a "standard" protocol see [issue #1](https://github.com/arrayexpress/magetabcheck/issues/1)) |  
+
+### List Of Known Hardware
+* Illumina Genome Analyzer,
+* Illumina Genome Analyzer II,
+* Illumina Genome Analyzer IIx,
+* Illumina HiSeq 2000,
+* Illumina HiSeq 1000,
+* Illumina MiSeq,
+* 454 GS,
+* 454 GS 20,
+* 454 GS FLX,
+* 454 GS FLX Titanium,
+* 454 GS Junior,
+* AB SOLiD System,
+* AB SOLiD System 2.0,
+* AB SOLiD System 3.0,
+* AB SOLiD 4 System,
+* AB SOLiD 4hq System,
+* AB SOLiD PI System,
+* AB SOLiD 5500,
+* AB SOLiD 5500xl,
+* Complete Genomics
 
 ## Publication Checks
-TBA
+|Ref |Modality|Type|Title|Explanation|
+|----|--------|----|-----|-----------|
+|PB01| warning |All| A publication should have at least one of PubMed ID or Publication DOI specified | At least one field `PubMed ID` or `Publication DOI` in IDF should be non empty |
+|PB02| **error** |All| PubMed Id must be numeric | If a value of `PubMed ID` field in IDF is not empty then  it must be numeric |
+|PB03| warning |All| A publication should have a list of authors | A `Publication Author List` field in IDF should be non empty |
+|PB04| warning |All| A publication should have a title | A `Publication Title` field in IDF should be non empty |
+|PB05| warning |All| A publication status should be specified | A `Publication Status` field in IDF should be non empty |
+|PB06| warning |All| A publication status should have term source specified | A `Publication Status Term Source REF` field in IDF should be non empty |
 
 ## Contact Checks 
 TBA
