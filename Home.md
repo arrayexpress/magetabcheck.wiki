@@ -11,7 +11,7 @@ Welcome to MageTabCheck wiki!
 Download the [latest jar](https://github.com/downloads/arrayexpress/magetabcheck/magetabcheck-1.0-jar-with-dependencies.jar) and run:  
 
 ```shell
-%java -jar magetabcheck-1.1-jar-with-dependencies.jar /path/or/url/to/idf
+java -jar magetabcheck-1.1-jar-with-dependencies.jar /path/or/url/to/idf
 ```
 where `/path/or/url/to/idf` could be a local path to idf file or an URL.
 
@@ -19,6 +19,12 @@ Additional Java options:
 
 * `-Defo.cachedir=/efo/cache/dir` - to cache EFO locally and prevent downloading it with every run
 * `-Dchecker.debug=true` - to turn debug output on/off
+
+E.g.
+```shell
+java -Dchecker.debug=true -jar magetabcheck-1.1-jar-with-dependencies.jar \
+     http://www.ebi.ac.uk/arrayexpress/files/E-MTAB-868/E-MTAB-868.idf.txt
+```
 
 ## Maven dependency
 TBA
