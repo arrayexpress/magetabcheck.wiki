@@ -24,6 +24,9 @@ E.g.
 ```shell
 java -Dchecker.debug=true -jar magetabcheck-1.1-jar-with-dependencies.jar \
      http://www.ebi.ac.uk/arrayexpress/files/E-MTAB-868/E-MTAB-868.idf.txt
+
+java -Defo.cachedir=/tmp/efo-cache -jar magetabcheck-1.1-jar-with-dependencies.jar \
+     /Users/bob/my-experiments/E-MTAB-123/E-MTAB-123.idf.txt
 ```
 
 ## Maven dependency
