@@ -8,8 +8,9 @@
 |SR05|warning|All|A source node should have more than 2 characteristic attributes | The number of characteristic attributes in source node should be grater than 2 |
 |SR07|warning|All|A source node should be described by a protocol| If it's not a root node, it should have incoming protocol nodes |
 
-+ Material Type Attribute Checks
-+ Characteristic Attribute Checks
+\+ Material Type Attribute Checks
+
+\+ Characteristic Attribute Checks
 
 ## Sample Node Checks
 |Ref |Modality|Type|Title|Details|
@@ -18,8 +19,9 @@
 |SM02|warning|All|A sample node should have 'Material Type' attribute specified | A sample node should have non empty `Material Type` attribute |
 |SM03|warning|All| A sample node should be described by a protocol| If it's not a root node, it should have incoming protocol nodes |
 
-+ Material Type Attribute Checks
-+ Characteristic Attribute Checks
+\+ Material Type Attribute Checks
+
+\+ Characteristic Attribute Checks
 
 ## Extract Node Checks
 |Ref |Modality|Type|Title|Details|
@@ -28,8 +30,9 @@
 |EX02|warning|All| An extract node should have 'Material Type' attribute specified | An extract node should have non empty `Material Type` attribute |
 |EX03|warning|All|An extract node should be described by a protocol| If it's not a root node, it should have incoming protocol nodes |
 
-+ Material Type Attribute Checks
-+ Characteristic Attribute Checks
+\+ Material Type Attribute Checks
+
+\+ Characteristic Attribute Checks
 
 ## Labeled Extract Node Checks
 |Ref |Modality|Type|Title|Details|
@@ -40,9 +43,11 @@
 |LE04|**error**|MA|A labeled extract node must have 'Label' attribute specified|A labeled extract node must have non empty `Label` attribute |
 |LE05|warning|MA|A labeled extract node (if it's not a root node) should be described by a protocol | |
 
-+ Material Type Attribute Checks
-+ Characteristic Attribute Checks
-+ Label Attribute Checks
+\+ Material Type Attribute Checks
+
+\+ Characteristic Attribute Checks
+
+\+ Label Attribute Checks
 
 ## Material Type Attribute Checks
 |Ref |Modality|Type|Title|Details|
@@ -58,7 +63,7 @@
 |CA02|warning|All|A characteristic attribute should have term source specified | Value of `Characteristic >> Term Source REF` should not be empty |
 |CA03|**error**|All|Term source of a characteristic attribute must be declared in IDF | Value of `Characteristic >> Term Source REF` must be a valid term source reference (declared in IDF) |
 
-+ Unit Attribute Checks
+\+ Unit Attribute Checks
 
 ## Unit Attribute Checks
 |Ref |Modality|Type|Title|Details|
@@ -83,7 +88,7 @@
 |PN04|warning|All| A protocol node should have term source specified | A protocol node should have non empty `Term Source REF` attribute value |
 |PN05|**error**|All| Term source value of a protocol node must be defined in IDF | A protocol node must have valid `Term Source REF` attribute value (declared in IDF) |
 
-+ Parameter Value Attribute Checks
+\+ Parameter Value Attribute Checks
 
 ## Parameter Value Attribute Checks
 |Ref |Modality|Type|Title|Details|
@@ -91,7 +96,7 @@
 |PV01|warning|All| A parameter value attribute (of a protocol) should have name specified | Name of `Parameter Value` attribute node should not be empty |
 |PV02|warning|All| A parameter value attribute (of a protocol) should have unit specified | Name of `Parameter Value >> Unit` attribute node should not be empty |
 
-+ Unit Attribute Checks
+\+ Unit Attribute Checks
 
 ## Factor Value Attribute Checks
 |Ref |Modality|Type|Title|Details|
@@ -100,7 +105,7 @@
 |FV02|warning|All| A factor value attribute should have term source specified | Value of `Factor Value >> Term Source REF` should not be empty |
 |FV03|warning|All|Term source of a factor value attribute must be declared in IDF | Value of `Factor Value >> Term Source REF` should be a valid term source reference (declared in IDF) |
  
-+ Unit Attribute Checks
+\+ Unit Attribute Checks
 
 ## Assay Node Checks
 |Ref |Modality|Type|Title|Details|
@@ -108,7 +113,7 @@
 |AS01|**error**|All|An assay node must have name specified | Name of an assay node must be non empty |
 |AS02|**error**|All|An assay node must have 'Technology Type' attribute specified | An assay node must have  non empty `Technology Type` attribute |
 
-+ Technology Type Attribute Checks
+\+ Technology Type Attribute Checks
 
 ## Technology Type Attribute Checks
 |Ref |Modality|Type|Title|Details|
