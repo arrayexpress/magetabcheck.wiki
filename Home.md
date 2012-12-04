@@ -8,7 +8,7 @@ Welcome to MageTabCheck wiki!
   * [1.0](https://github.com/arrayexpress/magetabcheck/blob/develop/doc/ReleaseNotes-1.0.md) 
 
 ## Command Line Usage
-Download the [latest jar](https://github.com/downloads/arrayexpress/magetabcheck/magetabcheck-1.0-jar-with-dependencies.jar) and run:  
+Download the [latest jar](https://github.com/downloads/arrayexpress/magetabcheck/magetabcheck-1.1-jar-with-dependencies.jar) and run:  
 
 ```shell
 java -jar magetabcheck-1.1-jar-with-dependencies.jar /path/or/url/to/idf
