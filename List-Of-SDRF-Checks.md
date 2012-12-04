@@ -146,7 +146,7 @@
 |----|--------|----|-----|-----------|
 |DA01|**error**|All|An array data node must have a name | Name of an array data node must not be empty ||
 |DA02|**error**|All|Name of an array data node must be a valid file location | |
-|DA03|warning|All|An array node should be described by a protocol | |
+|DA03|warning|All|An array data node should be described by a protocol | |
 
 ## Derived Array Data Checks
 |Ref |Modality|Type|Title|Details|
