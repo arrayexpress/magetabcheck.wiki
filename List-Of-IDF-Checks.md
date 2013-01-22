@@ -8,6 +8,7 @@ Type = experiment type to apply to (All - all, HTS - high throughput sequencing,
 |----|--------|----|-----|-----------|
 |G01 | **error** |All| Experiment title must be specified |`Investigation Title` field must be non empty |
 |G02 | **error** |All| Experiment description must be specified | `Experiment Description` field must non empty |
+|G09 | warning | All | Experiment description should be at least 50 characters long | `Experiment Description` field value should be at least 50 characters |
 |G03 | warning | All| Experiment date should be specified |`Date of Experiment` field should be non empty | 
 |G04 | **error** |All| Experiment date must be in 'YYYY-MM-DD' format | If `Date of Experiment` field is not empty then its value must be in 'YYYY-MM-DD' format|
 |G05 | **error** |All| Experiment public release date must be specified | `Public Release Date` field must be non empty|
