@@ -4,6 +4,7 @@ Welcome to MageTabCheck wiki!
 * List Of Checks
   * [[IDF Checks|List Of IDF Checks]]
   * [[SDRF Checks|List Of SDRF Checks]]
+* [[Downloads|Downloads]]
 
 ## Command Line Usage
 Download the [latest jar](https://github.com/downloads/arrayexpress/magetabcheck/magetabcheck-1.2-jar-with-dependencies.jar) and run:  
