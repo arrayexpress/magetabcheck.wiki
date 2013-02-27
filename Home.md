@@ -69,3 +69,4 @@ MageTabChecker checker;
 ...
 Collection<CheckResult> results = checker.check(experiment); 
 ```
+Note: EFO service initialization takes time, especially if it is not cached during previous runs and has to be downloaded. If you are planning to run the checker more than once I'd suggest to create a single instance of checker and use it as a service. To prevent EFO file download with every application start set ``-Defo.cachedir=..`` property.
