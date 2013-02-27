@@ -1,6 +1,6 @@
 Welcome to MageTabCheck wiki!
 
-* [Release Notes v1.3](https://github.com/arrayexpress/magetabcheck/blob/develop/ReleaseNotes.md) 
+* [Release Notes v1.4](https://github.com/arrayexpress/magetabcheck/blob/develop/ReleaseNotes.md) 
 * List Of Checks
   * [[IDF Checks|List Of IDF Checks]]
   * [[SDRF Checks|List Of SDRF Checks]]
@@ -29,4 +29,43 @@ java -Defo.cachedir=/tmp/efo-cache -jar magetabcheck-1.3-jar-with-dependencies.j
 ```
 
 ## Maven dependency
-TBA
+```xml
+<dependency>
+   <groupId>uk.ac.ebi.fg.annotare2</groupId>
+   <artifactId>magetabcheck</artifactId>
+   <version>1.4</version>
+</dependency>
+```
+E.g. Running checks on IDF-SDRF pair stored somewhere locally:
+```java
+final LimpopoBasedChecker checker = new LimpopoBasedChecker();
+...
+Collection<CheckResult> results = checker.check("/path/to/your/IDF");
+```
+
+E.g. Running checks on IDF-SDRF pair created on a fly:
+```java
+final LimpopoBasedChecker checker = new LimpopoBasedChecker();
+...
+MAGETABInvestigation investigation = new MAGETABInvestigation();
+investigation.IDF = // create IDF  
+investigation.SDRF = // create SDRF
+Collection<CheckResult> results = checker.check(investigation);
+```
+
+E.g. Specifying custom Guice module:
+```java
+final LimpopoBasedChecker checker = new LimpopoBasedChecker(yourGuiceModule);
+...
+```
+
+E.g. Overriding MageTabCheck module:
+```
+Injector injector = Guice.createInjector(Stage.DEVELOPMENT,
+                override(new CheckerModule()).with(new YourGuiceModule()));
+...
+@Inject
+MageTabChecker checker;
+...
+Collection<CheckResult> results = checker.check(experiment); 
+```
