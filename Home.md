@@ -53,7 +53,7 @@ investigation.SDRF = // create SDRF
 Collection<CheckResult> results = checker.check(investigation);
 ```
 
-E.g. Specifying custom Guice module:
+E.g. Specifying Guice module:
 ```java
 final LimpopoBasedChecker checker = new LimpopoBasedChecker(yourGuiceModule);
 ...
