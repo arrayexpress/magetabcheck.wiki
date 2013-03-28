@@ -1,7 +1,5 @@
-Welcome to MageTabCheck wiki!
-
 * [Release Notes v1.4](https://github.com/arrayexpress/magetabcheck/blob/develop/ReleaseNotes.md) 
-* List Of Checks
+* Implemented checks:
   * [IDF Checks](https://github.com/arrayexpress/magetabcheck/blob/develop/doc/idf-checks.md)
   * [SDRF Checks](https://github.com/arrayexpress/magetabcheck/blob/develop/doc/sdrf-checks.md)
 * [[Downloads|Downloads]]
