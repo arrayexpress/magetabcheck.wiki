@@ -81,7 +81,7 @@ efo.cachedir = /efo/cache/dir
 owlapi.entityExpansionLimit = 200000
 ```
 
-You can put it into the classpath of your application or specify the path as VM option in command line: 
+You can put it into the classpath of your application (named `MageTabCheck.properties`) or specify the path as VM option in command line: 
 
 ```shell
 java -Dchecker.properties=/path/to/my-checker.properties -jar magetabcheck-jar-with-dependencies.jar \
