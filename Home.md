@@ -5,7 +5,7 @@
 * [[Downloads|Downloads]]
 
 ## Command Line Usage
-Download the [latest jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.8-jar-with-dependencies.jar) and run:  
+Download the [latest jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.9-jar-with-dependencies.jar) and run:  
 
 ```shell
 java -jar magetabcheck-jar-with-dependencies.jar /path/or/url/to/idf
@@ -31,7 +31,7 @@ java -Defo.cachedir=/tmp/efo-cache -jar magetabcheck-jar-with-dependencies.jar \
 <dependency>
    <groupId>uk.ac.ebi.fg.annotare2</groupId>
    <artifactId>magetabcheck</artifactId>
-   <version>1.8</version>
+   <version>1.9</version>
 </dependency>
 ```
 E.g. Running checks on IDF-SDRF pair stored somewhere locally:
