@@ -1,11 +1,11 @@
-* [Release Notes v1.9](https://github.com/arrayexpress/magetabcheck/blob/develop/ReleaseNotes.md) 
+* [Release Notes v1.10](https://github.com/arrayexpress/magetabcheck/blob/develop/ReleaseNotes.md) 
 * Implemented checks:
   * [IDF Checks](https://github.com/arrayexpress/magetabcheck/blob/develop/doc/idf-checks.md)
   * [SDRF Checks](https://github.com/arrayexpress/magetabcheck/blob/develop/doc/sdrf-checks.md)
 * [[Downloads|Downloads]]
 
 ## Command Line Usage
-Download the [latest jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.9-jar-with-dependencies.jar) and run:  
+Download the [latest jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.10-jar-with-dependencies.jar) and run:  
 
 ```shell
 java -jar magetabcheck-jar-with-dependencies.jar /path/or/url/to/idf
