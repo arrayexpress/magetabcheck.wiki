@@ -1,11 +1,11 @@
-* [Release Notes v1.15](https://github.com/arrayexpress/magetabcheck/blob/develop/ReleaseNotes.md) 
+* [Release Notes v1.16](https://github.com/arrayexpress/magetabcheck/blob/develop/ReleaseNotes.md) 
 * Implemented checks:
   * [IDF Checks](https://github.com/arrayexpress/magetabcheck/blob/develop/doc/idf-checks.md)
   * [SDRF Checks](https://github.com/arrayexpress/magetabcheck/blob/develop/doc/sdrf-checks.md)
 * [[Downloads|Downloads]]
 
 ## Command Line Usage
-Download the [latest jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.15-jar-with-dependencies.jar) and run:  
+Download the [latest jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.16-jar-with-dependencies.jar) and run:  
 
 ```shell
 java -jar magetabcheck-jar-with-dependencies.jar /path/or/url/to/idf
@@ -31,7 +31,7 @@ java -Defo.cachedir=/tmp/efo-cache -jar magetabcheck-jar-with-dependencies.jar \
 <dependency>
    <groupId>uk.ac.ebi.fg.annotare2</groupId>
    <artifactId>magetabcheck</artifactId>
-   <version>1.11</version>
+   <version>1.16</version>
 </dependency>
 ```
 E.g. Running checks on IDF-SDRF pair stored somewhere locally:
