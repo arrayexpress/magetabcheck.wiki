@@ -5,7 +5,7 @@
 * [[Downloads|Downloads]]
 
 ## Command Line Usage
-Download the [latest jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.18-jar-with-dependencies.jar) and run:  
+Download the [latest jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.19-jar-with-dependencies.jar) and run:  
 
 ```shell
 java -jar magetabcheck-jar-with-dependencies.jar /path/or/url/to/idf
