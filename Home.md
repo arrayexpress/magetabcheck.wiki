@@ -1,4 +1,4 @@
-* [Release Notes v1.21](https://github.com/arrayexpress/magetabcheck/blob/develop/ReleaseNotes.md) 
+* [Release Notes v1.22](https://github.com/arrayexpress/magetabcheck/blob/develop/ReleaseNotes.md) 
 * Implemented checks:
   * [IDF Checks](https://github.com/arrayexpress/magetabcheck/blob/develop/doc/idf-checks.md)
   * [SDRF Checks](https://github.com/arrayexpress/magetabcheck/blob/develop/doc/sdrf-checks.md)
