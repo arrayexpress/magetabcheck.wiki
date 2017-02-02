@@ -1,6 +1,8 @@
-The latest jar with all dependencies: [magetabcheck-1.20-jar-with-dependencies.jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.20-jar-with-dependencies.jar)
+The latest jar with all dependencies: [magetabcheck-1.22-jar-with-dependencies.jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.22-jar-with-dependencies.jar)
 
 Previous releases:
+* [magetabcheck-1.21-jar-with-dependencies.jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.21-jar-with-dependencies.jar)
+* [magetabcheck-1.20-jar-with-dependencies.jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.20-jar-with-dependencies.jar)
 * [magetabcheck-1.19-jar-with-dependencies.jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.19-jar-with-dependencies.jar)
 * [magetabcheck-1.18-jar-with-dependencies.jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.18-jar-with-dependencies.jar)
 * [magetabcheck-1.17-jar-with-dependencies.jar](ftp://ftp.ebi.ac.uk/pub/databases/microarray/code/annotare2/magetabcheck/magetabcheck-1.17-jar-with-dependencies.jar)
